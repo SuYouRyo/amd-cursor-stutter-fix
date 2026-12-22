@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WpaPerformanceSummary Version="1.0" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <TraceInformation>
+    <TraceFileName>stall-capture.etl</TraceFileName>
+    <StartTime>2026-12-22T13:24:04.0268313Z</StartTime>
+    <StopTime>2026-12-22T13:24:44.5367362Z</StopTime>
+    <Duration>00:00:40.5099049</Duration>
+    <SystemInformation>
+      <NumberOfProcessors>16</NumberOfProcessors>
+      <MemorySize>32681</MemorySize>
+      <PageSize>4096</PageSize>
+    </SystemInformation>
+    <TracingInformation>
+      <EventsLost>9946</EventsLost>
+      <BuffersWritten>0</BuffersWritten>
+      <BuffersLost>0</BuffersLost>
+      <TotalBytes>0</TotalBytes>
+    </TracingInformation>
+  </TraceInformation>
+  <EventCounts>
+    <EventCount Name="StackWalk">2325365</EventCount>
+    <EventCount Name="CSwitch">1260917</EventCount>
+    <EventCount Name="ReadyThread">700168</EventCount>
+    <EventCount Name="SampledProfile">135782</EventCount>
+    <EventCount Name="SetThreadPriority">1588</EventCount>
+    <EventCount Name="Process">147</EventCount>
+    <EventCount Name="Thread">135</EventCount>
+    <EventCount Name="Image">29</EventCount>
+    <EventCount Name="DiskIO">26</EventCount>
+    <EventCount Name="FileIO">26</EventCount>
+    <EventCount Name="Registry">24</EventCount>
+    <EventCount Name="Network">20</EventCount>
+    <EventCount Name="Handle">14</EventCount>
+    <EventCount Name="ALPC">12</EventCount>
+    <EventCount Name="DPC">9</EventCount>
+    <EventCount Name="Interrupt">8</EventCount>
+    <EventCount Name="Memory">8</EventCount>
+    <EventCount Name="Pool">6</EventCount>
+    <EventCount Name="Driver">6</EventCount>
+    <EventCount Name="Object">4</EventCount>
+    <EventCount Name="System">4</EventCount>
+  </EventCounts>
+  <Summary />
+</WpaPerformanceSummary>

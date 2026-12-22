@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WpaPerformanceReport Version="1.0" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <TraceInformation>
+    <TraceFileName>stall-capture.etl</TraceFileName>
+    <StartTime>2026-12-22T13:24:04.0268313Z</StartTime>
+    <StopTime>2026-12-22T13:24:44.5367362Z</StopTime>
+    <Duration>00:00:40.5099049</Duration>
+    <SystemInformation>
+      <NumberOfProcessors>16</NumberOfProcessors>
+      <MemorySize>32681</MemorySize>
+      <PageSize>4096</PageSize>
+    </SystemInformation>
+    <TracingInformation>
+      <EventsLost>9946</EventsLost>
+      <BuffersWritten>0</BuffersWritten>
+      <BuffersLost>0</BuffersLost>
+      <TotalBytes>0</TotalBytes>
+    </TracingInformation>
+  </TraceInformation>
+  <PerformanceInvestigations>
+    <PerformanceInvestigation Name="WPR">
+      <Workload Name="CPU Usage" />
+    </PerformanceInvestigation>
+  </PerformanceInvestigations>
+</WpaPerformanceReport>
